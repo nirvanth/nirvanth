@@ -1,16 +1,17 @@
 ## Hi there 👋
+I'm Nirvanth, a freshman at Zhejiang University.(my honour😀)
 
-<!--
-**nirvanth/nirvanth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Major: Environmental Engineering
+💻 Currently learning: Python, Calculus, Analytical Chemistry
+🎬 Interests: Video editing, open source, AI tools
 
-Here are some ideas to get you started:
+🛠️ Tools I use
+- Python | VS Code | Git
+- GitHub Copilot
+- DaVinci Resolve, CapCut
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 My Repos
+currently i get nothing but im sure this isnt gonna to be the same in the future
+
+📫 Contact
+- Email: that is a secret(impermanently)
