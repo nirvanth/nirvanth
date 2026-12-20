@@ -11,7 +11,7 @@ I'm Nirvanth, a freshman at Zhejiang University.(my honour😀)
 - DaVinci Resolve, CapCut
 
 📂 My Repos
-currently i get nothing but im sure this isnt gonna to be the same in the future
+- currently i get nothing but im sure this isnt gonna to be the same in the future
 
 📫 Contact
 - Email: that is a secret(impermanently)
